@@ -13,12 +13,35 @@ updated: 2026-11-13
 > **C# · ASP.NET Core · Clean Architecture · CQRS + MediatR · EF Core**
 > Lộ trình: [[Roadmap-DotNet]] · Bảng tiến độ: [[Learning-Board]] · Bản đồ Java→.NET: [[Java-to-DotNet-Mental-Map]]
 
+## 📍 Đang làm gì — bước tiếp theo
+
+```dataview
+TABLE WITHOUT ID file.link AS "Task", status AS "Trạng thái", next_step AS "➡️ Bước tiếp theo", blocked_by AS "Bị chặn bởi", project AS "Project"
+FROM "05-Projects-POCs" OR "06-Work"
+WHERE type = "task-brief" AND status != "done"
+SORT choice(status = "blocked", 0, choice(status = "doing", 1, 2)) ASC, updated DESC
+```
+
+> [!tip]- Bị lạc? Làm theo thứ tự này
+> 1. **Không rõ "xong là gì"** → mở task brief, điền mục *Xong khi* (hoặc tạo mới bằng [[task-brief-template]]).
+> 2. **Không biết làm gì tiếp** → chọn bước nhỏ nhất có phản hồi thật, ghi vào `next_step`.
+> 3. **Không hiểu project** → mở Project Map, trace 1 request ([[project-map-template]]).
+> 4. **Kẹt quá 30 phút** → viết 3 dòng *đang làm gì / đã thử gì / giả thuyết* → hỏi.
+> 📖 Chi tiết: [[Task-Clarity-and-Next-Steps]] · [[Understanding-an-Unfamiliar-Codebase]]
+
+```dataview
+TABLE WITHOUT ID file.link AS "🗺️ Project Map", project AS "Project", updated AS "Cập nhật"
+FROM "05-Projects-POCs" OR "06-Work"
+WHERE type = "project-map"
+```
+
 ## 🧭 Điểm vào nhanh
 | Khu vực | Note gốc |
 | --- | --- |
 | 🟣 .NET / C# | [[Java-to-DotNet-Mental-Map]] |
 | 🏛️ Kiến trúc & Design | **[[Architecture-Design-MOC]]** (lộ trình đọc + bảng tra "vấn đề → pattern") |
 | 🧠 Tư duy thiết kế | [[Design-Thinking-Process]] · [[Code-Smells-and-Refactoring]] |
+| 🧭 Cách làm việc | [[Task-Clarity-and-Next-Steps]] · [[Understanding-an-Unfamiliar-Codebase]] |
 | 📐 Nguyên tắc | [[Coupling-and-Cohesion]] · [[SOLID-Principles]] · [[Core-Design-Principles]] |
 | 🧩 Patterns | [[Behavioral-Patterns]] · [[Structural-Patterns]] · [[Creational-Patterns]] · [[DDD-Tactical-Patterns]] |
 | 🏗️ Kiến trúc | [[Clean-Architecture-in-DotNet]] · [[CQRS-and-MediatR-Pattern]] · [[Monolithic-Architecture]] · [[Modular-Monolith]] · [[Microservices-Architecture]] · [[Architecture-Styles-Comparison]] |

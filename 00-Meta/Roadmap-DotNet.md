@@ -17,7 +17,7 @@ updated: 2026-11-13
 
 ```mermaid
 flowchart LR
-    P0["Phase 0<br/>Setup vault"] --> P1["Phase 1<br/>C# cho Java dev<br/>~2 tuần"]
+    P0["Phase 0<br/>Setup vault"] --> P1["Phase 1<br/>C#35; cho Java dev<br/>~2 tuần"]
     P1 --> P2["Phase 2<br/>ASP.NET Core<br/>~2 tuần"]
     P2 --> P3["Phase 3<br/>EF Core<br/>~2 tuần"]
     P3 --> P4["Phase 4<br/>Clean Arch + CQRS<br/>~3 tuần"]

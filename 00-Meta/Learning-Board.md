@@ -6,6 +6,8 @@ kanban-plugin: board
 
 ## 📥 Backlog
 
+- [ ] [[Task-Clarity-and-Next-Steps]]
+- [ ] [[Understanding-an-Unfamiliar-Codebase]]
 - [ ] [[Design-Thinking-Process]]
 - [ ] [[Coupling-and-Cohesion]]
 - [ ] [[SOLID-Principles]]

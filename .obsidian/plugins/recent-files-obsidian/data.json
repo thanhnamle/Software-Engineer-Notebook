@@ -1,12 +1,36 @@
 {
   "recentFiles": [
     {
-      "basename": "Code-Smells-and-Refactoring",
-      "path": "02-Architecture-Design/01-Mindset/Code-Smells-and-Refactoring.md"
+      "basename": "Task-Clarity-and-Next-Steps",
+      "path": "02-Architecture-Design/01-Mindset/Task-Clarity-and-Next-Steps.md"
+    },
+    {
+      "basename": "Home",
+      "path": "00-Meta/Home.md"
     },
     {
       "basename": "POC-01-Ordering-Clean-Architecture",
       "path": "05-Projects-POCs/POC-01-Ordering-Clean-Architecture.md"
+    },
+    {
+      "basename": "Work-Index",
+      "path": "06-Work/Work-Index.md"
+    },
+    {
+      "basename": "Roadmap-DotNet",
+      "path": "00-Meta/Roadmap-DotNet.md"
+    },
+    {
+      "basename": "Learning-Board",
+      "path": "00-Meta/Learning-Board.md"
+    },
+    {
+      "basename": "Start Here",
+      "path": "TaskNotes/Start Here.md"
+    },
+    {
+      "basename": "Code-Smells-and-Refactoring",
+      "path": "02-Architecture-Design/01-Mindset/Code-Smells-and-Refactoring.md"
     },
     {
       "basename": "DDD-Tactical-Patterns",
@@ -19,10 +43,6 @@
     {
       "basename": "mini-calendar-default",
       "path": "TaskNotes/Views/mini-calendar-default.base"
-    },
-    {
-      "basename": "Start Here",
-      "path": "TaskNotes/Start Here.md"
     },
     {
       "basename": "Java-to-DotNet-Mental-Map",

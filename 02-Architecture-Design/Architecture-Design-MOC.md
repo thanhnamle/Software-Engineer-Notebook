@@ -26,6 +26,7 @@ flowchart TB
         direction LR
         M1["Design Thinking Process"]
         M2["Code Smells & Refactoring"]
+        M3["Task Clarity · Hiểu codebase lạ"]
     end
 
     subgraph P["📐 02 · Principles — Nguyên tắc"]
@@ -59,7 +60,7 @@ flowchart TB
     classDef p fill:#bbf7d0,stroke:#15803d,color:#111
     classDef pt fill:#bfdbfe,stroke:#1d4ed8,color:#111
     classDef s fill:#e9d5ff,stroke:#7e22ce,color:#111
-    class M1,M2 m
+    class M1,M2,M3 m
     class P0,P1,P2 p
     class G,E,D pt
     class S0,S1,S2,S4 s
@@ -75,6 +76,8 @@ flowchart TB
 
 | # | Note | Trả lời câu hỏi | Thời gian |
 | --- | --- | --- | --- |
+| 0a | [[Task-Clarity-and-Next-Steps]] | Không rõ mục tiêu / không biết bước tiếp theo thì làm gì? | 30' |
+| 0b | [[Understanding-an-Unfamiliar-Codebase]] | Làm sao hiểu nhanh một project đang chạy thế nào? | 40' |
 | 1 | [[Design-Thinking-Process]] | Trước khi gõ code, tôi cần nghĩ những gì, theo thứ tự nào? | 45' |
 | 2 | [[Coupling-and-Cohesion]] | Làm sao biết một thiết kế là "tốt" hay "tệ"? | 30' |
 | 3 | [[SOLID-Principles]] | 5 nguyên tắc nền tảng của OOP design, áp dụng trong .NET ra sao? | 60' |
@@ -141,6 +144,15 @@ flowchart TB
 | Lưu DB xong nhưng publish message thất bại → dữ liệu lệch | Transactional Outbox | [[Domain-Events-and-Outbox]] |
 | Exception bị dùng để điều khiển luồng nghiệp vụ bình thường | Result pattern | [[Result-Pattern-vs-Exceptions]] |
 
+### Cách làm việc (khi bị lạc)
+| Triệu chứng | Hướng giải quyết | Xem |
+| --- | --- | --- |
+| Code mãi không biết khi nào dừng, làm xong bị nói "không phải ý tôi" | Task Brief + Acceptance Criteria + viết demo/PR trước | [[Task-Clarity-and-Next-Steps]] |
+| Task quá to, không biết bắt đầu từ đâu | Chia lát dọc, lát 0 là walking skeleton | [[Task-Clarity-and-Next-Steps]] |
+| Sửa 1 chỗ vỡ 30 chỗ, càng sửa càng rối | Mikado Method | [[Task-Clarity-and-Next-Steps]] |
+| Không hiểu request đi qua đâu, F12 không nhảy tới code thật | Trace 1 request bằng debugger, vẽ C4 | [[Understanding-an-Unfamiliar-Codebase]] |
+| Thấy code "vô lý" muốn xoá | Chesterton's fence: `git blame` trước | [[Understanding-an-Unfamiliar-Codebase]] |
+
 ### Cấu trúc hệ thống
 | Triệu chứng | Hướng giải quyết | Xem |
 | --- | --- | --- |
@@ -182,6 +194,8 @@ flowchart LR
 ### 🧠 01 · Mindset
 - [[Design-Thinking-Process]]: quy trình tư duy, checklist trước khi code, ADR mini, ví dụ thiết kế tính năng coupon
 - [[Code-Smells-and-Refactoring]]: catalog smell, mỗi smell kèm refactoring và pattern tương ứng, quy trình refactor an toàn
+- [[Task-Clarity-and-Next-Steps]]: 3 kiểu "bị lạc", Task Brief, lát dọc, walking skeleton, Mikado, giao thức gỡ kẹt 30 phút
+- [[Understanding-an-Unfamiliar-Codebase]]: đọc codebase từ ngoài vào trong, tìm điểm vào, trace request, C4, Project Map
 
 ### 📐 02 · Principles
 - [[Coupling-and-Cohesion]]: các loại coupling/cohesion, connascence, metric instability
