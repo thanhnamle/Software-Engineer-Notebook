@@ -27,6 +27,7 @@ SORT choice(status = "blocked", 0, choice(status = "doing", 1, 2)) ASC, updated 
 > 2. **Không biết làm gì tiếp** → chọn bước nhỏ nhất có phản hồi thật, ghi vào `next_step`.
 > 3. **Không hiểu project** → mở Project Map, trace 1 request ([[project-map-template]]).
 > 4. **Kẹt quá 30 phút** → viết 3 dòng *đang làm gì / đã thử gì / giả thuyết* → hỏi.
+> 5. **AI code xong mà không hiểu** → `git diff --stat`, đọc test → điểm vào, chỉ hỏi file 🟡🔴 ([[ai-change-review-template]] · [[AI-Prompt-Library]]).
 > 📖 Chi tiết: [[Task-Clarity-and-Next-Steps]] · [[Understanding-an-Unfamiliar-Codebase]]
 
 ```dataview
@@ -41,7 +42,7 @@ WHERE type = "project-map"
 | 🟣 .NET / C# | [[Java-to-DotNet-Mental-Map]] |
 | 🏛️ Kiến trúc & Design | **[[Architecture-Design-MOC]]** (lộ trình đọc + bảng tra "vấn đề → pattern") |
 | 🧠 Tư duy thiết kế | [[Design-Thinking-Process]] · [[Code-Smells-and-Refactoring]] |
-| 🧭 Cách làm việc | [[Task-Clarity-and-Next-Steps]] · [[Understanding-an-Unfamiliar-Codebase]] |
+| 🧭 Cách làm việc | [[Task-Clarity-and-Next-Steps]] · [[Understanding-an-Unfamiliar-Codebase]] · [[Understanding-AI-Generated-Code]] · [[Effective-Prompting-for-Developers]] · 🧰 [[AI-Prompt-Library]] |
 | 📐 Nguyên tắc | [[Coupling-and-Cohesion]] · [[SOLID-Principles]] · [[Core-Design-Principles]] |
 | 🧩 Patterns | [[Behavioral-Patterns]] · [[Structural-Patterns]] · [[Creational-Patterns]] · [[DDD-Tactical-Patterns]] |
 | 🏗️ Kiến trúc | [[Clean-Architecture-in-DotNet]] · [[CQRS-and-MediatR-Pattern]] · [[Monolithic-Architecture]] · [[Modular-Monolith]] · [[Microservices-Architecture]] · [[Architecture-Styles-Comparison]] |

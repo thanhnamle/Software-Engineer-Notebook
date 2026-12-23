@@ -386,6 +386,7 @@ Tạo **một Project Map cho mỗi project** bằng [[project-map-template]], �
 
 ## 7. Liên kết & Tham khảo
 - **Bản đồ:** [[Architecture-Design-MOC]] · [[Home]]
-- **Template:** [[project-map-template]] · [[task-brief-template]]
+- **Template:** [[project-map-template]] · [[task-brief-template]] · [[ai-change-review-template]]
+- **Khi dùng AI:** [[Understanding-AI-Generated-Code]] · [[AI-Prompt-Library]]
 - **Note liên quan:** [[Task-Clarity-and-Next-Steps]] · [[Clean-Architecture-in-DotNet]] · [[Code-Smells-and-Refactoring]] · [[Java-to-DotNet-Mental-Map]]
 - **Nguồn:** c4model.com (Simon Brown) · *Your Code as a Crime Scene* (Adam Tornhill) · *Programming as Theory Building* (Peter Naur, 1985) · EF Core docs — Simple Logging

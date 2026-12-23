@@ -70,7 +70,7 @@ CÁCH DÙNG (ẩn khi đọc) — xem [[Task-Clarity-and-Next-Steps]]
 - [ ] Tất cả tiêu chí mục 3 đạt, có test
 - [ ] Build + test xanh trên CI
 - [ ] Migration (nếu có) đã kiểm tra
-- [ ] Đã review / tự review diff
+- [ ] Đã review / tự review diff (code AI viết: dùng [[ai-change-review-template]], không còn file 🔴)
 - [ ] Đã cập nhật Project Map / README nếu phát hiện điều mới
 
 ## 10. 🧠 Học được gì

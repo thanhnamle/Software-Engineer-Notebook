@@ -8,6 +8,8 @@ kanban-plugin: board
 
 - [ ] [[Task-Clarity-and-Next-Steps]]
 - [ ] [[Understanding-an-Unfamiliar-Codebase]]
+- [ ] [[Understanding-AI-Generated-Code]]
+- [ ] [[Effective-Prompting-for-Developers]]
 - [ ] [[Design-Thinking-Process]]
 - [ ] [[Coupling-and-Cohesion]]
 - [ ] [[SOLID-Principles]]

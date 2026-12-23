@@ -26,7 +26,7 @@ flowchart TB
         direction LR
         M1["Design Thinking Process"]
         M2["Code Smells & Refactoring"]
-        M3["Task Clarity · Hiểu codebase lạ"]
+        M3["Task Clarity · Hiểu codebase lạ · Làm việc với AI"]
     end
 
     subgraph P["📐 02 · Principles — Nguyên tắc"]
@@ -78,6 +78,8 @@ flowchart TB
 | --- | --- | --- | --- |
 | 0a | [[Task-Clarity-and-Next-Steps]] | Không rõ mục tiêu / không biết bước tiếp theo thì làm gì? | 30' |
 | 0b | [[Understanding-an-Unfamiliar-Codebase]] | Làm sao hiểu nhanh một project đang chạy thế nào? | 40' |
+| 0c | [[Understanding-AI-Generated-Code]] | AI code xong, đọc từ đâu? AI giải thích quá cao siêu thì làm sao? | 30' |
+| 0d | [[Effective-Prompting-for-Developers]] | Viết prompt thế nào để AI làm đúng ngay từ đầu? | 25' |
 | 1 | [[Design-Thinking-Process]] | Trước khi gõ code, tôi cần nghĩ những gì, theo thứ tự nào? | 45' |
 | 2 | [[Coupling-and-Cohesion]] | Làm sao biết một thiết kế là "tốt" hay "tệ"? | 30' |
 | 3 | [[SOLID-Principles]] | 5 nguyên tắc nền tảng của OOP design, áp dụng trong .NET ra sao? | 60' |
@@ -152,6 +154,9 @@ flowchart TB
 | Sửa 1 chỗ vỡ 30 chỗ, càng sửa càng rối | Mikado Method | [[Task-Clarity-and-Next-Steps]] |
 | Không hiểu request đi qua đâu, F12 không nhảy tới code thật | Trace 1 request bằng debugger, vẽ C4 | [[Understanding-an-Unfamiliar-Codebase]] |
 | Thấy code "vô lý" muốn xoá | Chesterton's fence: `git blame` trước | [[Understanding-an-Unfamiliar-Codebase]] |
+| AI code xong, không biết đọc từ đâu | Diff stat → test → điểm vào → domain; đánh dấu 🟢🟡🔴 | [[Understanding-AI-Generated-Code]] · [[ai-change-review-template]] |
+| AI giải thích quá cao siêu | Khai báo người nghe, đi qua code với giá trị thật, so sánh Spring | [[AI-Prompt-Library#2. Khi lời giải thích quá cao siêu]] |
+| AI làm sai ý, sửa qua sửa lại mãi | Prompt 6 phần, để AI hỏi lại, sai 2 lần thì sửa prompt hoặc mở chat mới | [[Effective-Prompting-for-Developers]] · [[prompt-template]] |
 
 ### Cấu trúc hệ thống
 | Triệu chứng | Hướng giải quyết | Xem |
@@ -196,6 +201,8 @@ flowchart LR
 - [[Code-Smells-and-Refactoring]]: catalog smell, mỗi smell kèm refactoring và pattern tương ứng, quy trình refactor an toàn
 - [[Task-Clarity-and-Next-Steps]]: 3 kiểu "bị lạc", Task Brief, lát dọc, walking skeleton, Mikado, giao thức gỡ kẹt 30 phút
 - [[Understanding-an-Unfamiliar-Codebase]]: đọc codebase từ ngoài vào trong, tìm điểm vào, trace request, C4, Project Map
+- [[Understanding-AI-Generated-Code]]: chia nhỏ trước khi AI code, thứ tự đọc thay đổi, 8 cách hạ mức lời giải thích, teach-back, checklist lỗi AI hay mắc
+- [[Effective-Prompting-for-Developers]]: công thức prompt 6 phần, 10 thói quen, prompt cho debug/thiết kế/refactor/test, xử lý khi chat đi lòng vòng
 
 ### 📐 02 · Principles
 - [[Coupling-and-Cohesion]]: các loại coupling/cohesion, connascence, metric instability

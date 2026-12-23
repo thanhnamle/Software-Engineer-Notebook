@@ -1,20 +1,28 @@
 {
   "recentFiles": [
     {
+      "basename": "DSM - Daily Scrum Meetings",
+      "path": "DSM - Daily Scrum Meetings.md"
+    },
+    {
       "basename": "Task-Clarity-and-Next-Steps",
       "path": "02-Architecture-Design/01-Mindset/Task-Clarity-and-Next-Steps.md"
+    },
+    {
+      "basename": "Effective-Prompting-for-Developers",
+      "path": "02-Architecture-Design/01-Mindset/Effective-Prompting-for-Developers.md"
     },
     {
       "basename": "Home",
       "path": "00-Meta/Home.md"
     },
     {
-      "basename": "POC-01-Ordering-Clean-Architecture",
-      "path": "05-Projects-POCs/POC-01-Ordering-Clean-Architecture.md"
+      "basename": "AI-Prompt-Library",
+      "path": "00-Meta/AI-Prompt-Library.md"
     },
     {
-      "basename": "Work-Index",
-      "path": "06-Work/Work-Index.md"
+      "basename": "Understanding-AI-Generated-Code",
+      "path": "02-Architecture-Design/01-Mindset/Understanding-AI-Generated-Code.md"
     },
     {
       "basename": "Roadmap-DotNet",
@@ -23,6 +31,22 @@
     {
       "basename": "Learning-Board",
       "path": "00-Meta/Learning-Board.md"
+    },
+    {
+      "basename": "Architecture-Design-MOC",
+      "path": "02-Architecture-Design/Architecture-Design-MOC.md"
+    },
+    {
+      "basename": "Understanding-AI-Generated-Code",
+      "path": "Understanding-AI-Generated-Code.md"
+    },
+    {
+      "basename": "POC-01-Ordering-Clean-Architecture",
+      "path": "05-Projects-POCs/POC-01-Ordering-Clean-Architecture.md"
+    },
+    {
+      "basename": "Work-Index",
+      "path": "06-Work/Work-Index.md"
     },
     {
       "basename": "Start Here",
